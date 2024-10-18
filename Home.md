@@ -52,7 +52,7 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 • Musique, effets sonores et ambience : Une bibliothèque de sons seront sollicités par le jeu et utilisés à de moments appropriés. Ceux-ci resteront fidèles à la philosophie et à l’esprit loufoque du jeu ;
 
-•Modularité : Le jeu doit être modulaire, afin de permettre une maintenance aisée mais également la possibilité d’ajouter diverses fonctionnalités au jeu facilement, ce par d’autres personnes que les développeurs du projet.
+• Modularité : Le jeu doit être modulaire, afin de permettre une maintenance aisée mais également la possibilité d’ajouter diverses fonctionnalités au jeu facilement, ce par d’autres personnes que les développeurs du projet.
 
 **Mini-jeux :**
 
@@ -78,11 +78,11 @@ Le projet est confronté à certaines contraintes techniques, qui sont les suiva
 
 • Contrôleurs / périphériques de contrôle : Le jeu utilisera les commandes classiques d’un clavier et d’une souris d’un ordinateur commun. 
 
-###VIII. Enveloppe budgétaire 
+### VIII. Enveloppe budgétaire 
 
 Le client et le prestataire se mettent d’accord sur un budget de 7000€. Il y aurait 4000€ pour le développement, 1000€ pour les graphismes, 500€ pour les sons et bruitages, 1500€ pour les tests.
 
-###IX. Organisation
+### IX. Organisation
 
 Les développeurs du projet, qui sont pour rappel des étudiants à l’EPHEC en technologies de l’informatique, s’engagent à organiser au minimum une réunion de minimum deux heures par jours, que ce soit en face-à-face ou en visioconférence.
 
