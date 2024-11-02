@@ -84,5 +84,12 @@ Le client et le prestataire se mettent d’accord sur un budget de 7000€. Il y
 
 ### IX. Organisation
 
-Les développeurs du projet, qui sont pour rappel des étudiants à l’EPHEC en technologies de l’informatique, s’engagent à organiser au minimum une réunion de minimum deux heures par jours, que ce soit en face-à-face ou en visioconférence.
+Les développeurs du projet, qui sont pour rappel des étudiants à l’EPHEC en technologies de l’informatique, s’engagent à organiser au minimum une réunion de minimum deux heures par jours, que ce soit en face-à-face ou en visioconférence. Un échange est prévu avec le client à la fin de chaque phase du développement pour réorienté le projet si besoins. Les Phases se déroule comme ceci : 
+* Semaine 1 : Cahier des charges.
+* Semaine 2 : Diagramme de classe ULM
+* Semaine 3 : Minimal viable product
+* Semaine 4 : Spec
+* Semaine 5 & 6: Développement avancé  
+* Semaine 7 : Test
+* Semaine 8 : Validation
 
