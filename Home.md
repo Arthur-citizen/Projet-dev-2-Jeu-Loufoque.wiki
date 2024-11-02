@@ -93,3 +93,11 @@ Les développeurs du projet, qui sont pour rappel des étudiants à l’EPHEC en
 * Semaine 7 : Test
 * Semaine 8 : Validation
 
+### X. Minimal Viable Product
+
+Le MVP le joueur sera placé sur une carte généré aléatoirement avec un nombre de case aléatoire. Il pourra lancé un dé et cela le fera avancer, il pourra alors tomber sur une des 3 types de cases :
+* Neutre : Il ne se passe rien.
+* Mini Jeu : Un mini jeu sera lancé et le joueur devra la réussir pour ne pas retourner en arrière.
+* Changement: Le plateau change de forme
+
+La victoire sera gérer quand le jouer tombe sur la case arrivé.
