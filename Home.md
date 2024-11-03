@@ -38,21 +38,24 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 **Fonctionnalités du jeu lui-même :**
 
-• Un plateau aléatoire : Chaque partie génèra un nouveau plateau de jeu sur lequel le joueur évoluera, ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement ;
+• Un plateau aléatoire : Chaque partie génèra un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de casse lié une par une , ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement ;
 
-• Mécanismes imprévisibles : Le jeu fera appel à des mécaniques pour son fonctionnement dont une de leur caractéristique majeure sera leur imprévision. Il sera dès lors impossible, par exemple, pour le jouer de savoir ce qui va lui être présenté par la suite ou encore quelles conditions il devra remplir pour remporter une victoire ;
+• Des cases évènement : Des cases qui modifieront le plateau en changeant la forme de celui ci ou en enlevant/rajoutant des cases.
 
-• Défis absurdes : Le joueur devra, pour progresser, répondre à des défis absurdes, allant de questions absurdes à des actions insensées ;
+• Défis absurdes : Le joueur devra, pour progresser, répondre à des défis absurdes, allant de questions absurdes à des actions insensées. Les défis seront donnée par l'IA a des moment aléatoire dans la partie ;
+
+• Des cases mini jeux : Des cases qui déclenche une mini jeu qui doit être réussi par le joueur pour ne pas retourner en arrière.
+
 
 • Intelligence artificielle insensée : Cette intelligence artificielle servira avant tout de principal adversaire au joueur. Elle lui posera régulièrement des difficultés par le biais de défis qu’elle imposera au joueur pour progresser et ne manquera pas de faire preuve de sarcasme et d’inventivité pour le surprendre. C’est elle qui sera l’esprit du jeu, si ce n’est le jeu lui-même. C’est elle qui se maîtrise le tout ;
 
 **Fonctionnalités techniques :**
 
-• Système de sauvegarde automatique : Le jeu bénéficiera d’un système de sauvegarde automatique permettant de relever le joueur de la tâche de devoir manuellement le faire ;
+• Système de sauvegarde automatique : Le jeu bénéficiera d’un système de sauvegarde automatique.;
 
-• Musique, effets sonores et ambience : Une bibliothèque de sons seront sollicités par le jeu et utilisés à de moments appropriés. Ceux-ci resteront fidèles à la philosophie et à l’esprit loufoque du jeu ;
+• Musique, effets sonores et ambiance : Le jeu utilisera différant effet sonore et des musiques afin de plonger à fond dans le jeu. ;
 
-• Modularité : Le jeu doit être modulaire, afin de permettre une maintenance aisée mais également la possibilité d’ajouter diverses fonctionnalités au jeu facilement, ce par d’autres personnes que les développeurs du projet.
+
 
 **Mini-jeux :**
 
