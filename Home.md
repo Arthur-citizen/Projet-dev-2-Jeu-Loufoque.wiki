@@ -38,7 +38,9 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 **Fonctionnalités du jeu lui-même :**
 
-• Un plateau aléatoire : Chaque partie génèra un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de casse lié une par une , ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement ;
+• Un menu : Le menu permet au joueur de démarrer une nouvelle partie où de continuer celle précédemment commencer (si elle existe).
+
+• Un plateau aléatoire : Chaque partie génèrera un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de casse lié une par une , ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement ;
 
 • Des cases évènement : Des cases qui modifieront le plateau en changeant la forme de celui ci ou en enlevant/rajoutant des cases.
 
@@ -65,7 +67,7 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 • Le jeu des énigmes illogiques : Le joueur reçoit une énigme loufoque et doit y répondre, il n’y a pas de réponse correcte c’est l’IA qui choisit de manière aléatoire.
 
-• Le concours de dessin de l’impossible : Le joueur doit dessiner quelque chose dans une temps limité et en évitant les obstacles visuels. Tant que le joueur évite les obstacles la mini-jeu est réussi.
+• Le concours de dessin de l’impossible : Le joueur doit dessiner quelque chose dans une temps limité et en évitant les obstacles visuels. Tant que le joueur évite les obstacles la mini jeu est réussi.
 
 • La case "musique des fous" : Le joueur écoute un son étrange et doit inventer un titre artistique pour ce « chef d’œuvre ». L’IA décide ensuite de manière aléatoire si c	’est assez loufoque.
 
@@ -73,11 +75,11 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 Le projet est confronté à certaines contraintes techniques, qui sont les suivantes :
 
-• Langage et technologies : Le jeu sera majoritairement développé dans le langage de programmation Python et devra finalement être disponible sous forme de fichier éxécutable Windows ;
+• Langage et technologies : Le jeu sera majoritairement développé dans le langage de programmation Python et devra finalement être disponible sous forme de fichier exécutable Windows ;
 
 • Pas de connexion internet : Le jeu doit être utilisable dans son entièreté hors-ligne ;
 
-• Performance basse : Le fichier éxécutable devra être en mesure d’opérer sur des machines aux performances plus basses que la moyenne, donc sans exiger des ressources graphiques et logiques trop importantes. Le code source devra donc être développé dans un esprit d’optimisation et de légèreté ;
+• Performance basse : Le fichier exécutable devra être en mesure d’opérer sur des machines aux performances plus basses que la moyenne, donc sans exiger des ressources graphiques et logiques trop importantes. Le code source devra donc être développé dans un esprit d’optimisation et de légèreté ;
 
 • Contrôleurs / périphériques de contrôle : Le jeu utilisera les commandes classiques d’un clavier et d’une souris d’un ordinateur commun. 
 
