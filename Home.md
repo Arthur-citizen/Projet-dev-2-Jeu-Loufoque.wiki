@@ -6,70 +6,66 @@ Professeur Farfelu est un scientifique passionné par la conception de jeux de p
 
 ### II.	Présentation du projet
 
-Le projet sera un jeu de plateau (généré de façon aléatoire) développé sur ordinateur qui se distinguera par le fait de posséder des règles dénuées de sens, qui sont modifiées en permanence non seulement par la façon dont le joueur joue mais aussi comment le jeu avance. Ce dernier présentera également des obstacles surpenant ayant pour principal objectif de déstabiliser, voire inquiéter le joueur.
+Le projet sera un jeu de plateau (généré de façon aléatoire) développé sur ordinateur qui se distinguera par le fait de posséder des règles dénuées de sens, qui sont modifiées en permanence non seulement par la façon dont le joueur joue mais aussi comment le jeu avance. Ce dernier présentera également des obstacles surprenant ayant pour principal objectif de déstabiliser le joueur.
 
-Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
+Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle (dans le lors) dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
 
-Le rendu final du jeu sera fait par le biais d’une interface graphique relativement simpliste, aussi bien pour miniser l’usage de ressources mais aussi pour une question d’ergonomie et de facilité de prise en main. Il est cependant explicitement demandé que la disposition de certains éléments de cette interface puissent changer de place lors d’une partie, ce afin de dérouter le joueur.
+Le rendu final du jeu sera fait par le biais d’une interface graphique relativement simpliste, aussi bien pour minimiser l’usage de ressources mais aussi pour une question d’ergonomie et de facilité de prise en main. Il est cependant explicitement demandé que la disposition de certains éléments de cette interface puissent changer de place lors d’une partie, ce afin de dérouter le joueur.
 
 ### III. Objectif du client
 
-La raison pour laquelle Professeur Farfelu souhaite que le développement d’un jeu de ce genre soit développé est purement motivée par un esprit de charité. En effet, il a émis la demande de conception de ce projet simplement car il estime que la vie de tous les jours manque parfois de désordre et est souvent trop dictée par des normes, conventions et règles. Il souhaite donc que les utilisateurs de ce jeu puissent bénéficier d’une sortie de l’ordinaire quotidien afin de toucher à l’extraordinaire, à un monde où il est impossible de prévoir à l’avance et d’anticiper. Il insiste sur le fait que le jeu doit surprendre le joueur mais attention, il faut que cette surprise reste agréable pour ce dernier et surout que le jeu ne finisse pas par être une épine dans le pied.
+La raison pour laquelle Professeur Farfelu souhaite que le développement d’un jeu de ce genre soit développé est purement motivée par un esprit de charité. En effet, il a émis la demande de conception de ce projet simplement car il estime que la vie de tous les jours manque parfois de désordre et est souvent trop dictée par des normes, conventions et règles. Il souhaite donc que les utilisateurs de ce jeu puissent bénéficier d’une porte sortie du quotidien afin de toucher à l’extraordinaire. Il insiste sur le fait que le jeu doit surprendre le joueur mais attention, il faut que cette surprise reste agréable pour ce dernier et surtout que le jeu ne finisse pas par être une épine dans le pied.
 
 Professeur Farfelu souhaite également que ce jeu soit facile à prendre en main et facile à comprendre afin qu’il soit accessible facilement pour le plus de personnes possibles.
 
 ### IV. Intervenants
 
-Les intervants dans le développement du projet sont les suivants :
+Les intervenants dans le développement du projet sont les suivants :
 
-**• Professeur Farfelu :** S’agissant du client, il s’occupera de formuler sa demande et éclaircir les points potentiels qui pourraient porter à confusion à l’équipe de développement. Il sera aussi celui qui valider le produit final si ce dernier s’avère satisfaisant pour répondre à la demande initiale ;
+**• Professeur Farfelu :** S’agissant du client, il s’occupera de formuler sa demande et éclaircir les points potentiels qui pourraient porter à confusion à l’équipe de développement. Il sera aussi celui qui valider le produit final si ce dernier s’avère satisfaisant pour répondre à la demande initiale.
 
-**• Les étudiants de l’EPHEC :** Développeurs principaux du projet, il s’occuperont d’effectuer les différentes étapes nécéssaires à une conception fructueuse d’un projet, allant de cerner la demande du client, de la conception du code et de son écriture, jusqu’à la publication du produit final.
+**• Les étudiants de l’EPHEC :** Développeurs principaux du projet, il s’occuperont d’effectuer les différentes étapes nécessaires à une conception fructueuse d’un projet, allant de cerner la demande du client, de la conception du code et de son écriture, jusqu’à la publication du produit final.
 
 ### V. Cible / utilisateurs
 
-Le projet est destiné à un public commun. Effectivement, le jeu se voudra être simple à prendre en main et à comprendre, ce afin que n’importe qui puisse en profiter. Il devra être jouable sur un ordinateur à internet grand public classique, le système d’exploitation Windows étant mis en lumière dans ce cas.
+Le projet est destiné à un public commun. Effectivement, le jeu se voudra être simple à prendre en main et à comprendre, ce afin que n’importe qui puisse en profiter. Il devra être jouable sur un ordinateur de bureau classique, le système d’exploitation Windows étant étant le plus commun.
 
-Il est à préciser que puisque le jeu doit être facile d’accès, il sera relativement léger graphiquement et logiquement afin de tourner sur la quasi totalité des ordinateurs communs mais aussi qu’il ne dépende pas d’une connexion internet pour fonctionner, le rendant dès lors utilisable sans compromis hors-ligne.
+Il est à préciser que puisque le jeu doit être facile d’accès, il sera relativement léger graphiquement et logiquement afin de tourner sur la quasi totalité des ordinateurs de bureau et hors-ligne.
 
 ### VI. Demandes fonctionnelles
 
-Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à le rendre surprenant et fidèle à sa philosophie d’extraordinarité et improvisation, tandis que d’autres seront présentes afin de faciliter l’utilisation du jeu mais aussi sa maintenance voire son éventuelle amélioration.
+Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à le rendre surprenant et fidèle à sa philosophie, tandis que d’autres seront présentes afin de faciliter l’utilisation du jeu, sa maintenance voire son éventuelle amélioration.
 
 **Fonctionnalités du jeu lui-même :**
 
 • Un menu : Le menu permet au joueur de démarrer une nouvelle partie où de continuer celle précédemment commencer (si elle existe).
 
-• Un plateau aléatoire : Chaque partie génèrera un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de casse lié une par une , ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement ;
+• Un plateau aléatoire : Chaque partie génèrera un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de case, ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement. La case de départ est verte et celle de fin est rouge. 
 
-• Des cases évènement : Des cases qui modifieront le plateau en changeant la forme de celui ci ou en enlevant/rajoutant des cases.
+• Des cases évènement : Des cases qui modifieront le plateau en changeant la forme de celui-ci. Ces cases sont bleu pour les défis insensés, orange pour les mini-jeux, mauve pour la modification du plateau de jeu et grise pour les cases neutres.
 
-• Défis absurdes : Le joueur devra, pour progresser, répondre à des défis absurdes, allant de questions absurdes à des actions insensées. Les défis seront donnée par l'IA a des moment aléatoire dans la partie ;
+• Défis absurdes : Le joueur devra, pour progresser, répondre à des défis absurdes, allant de questions absurdes à des actions insensées. Les défis seront donnée par l'adversaire (le programme), lorsque le joueur atterrit sur des cases précises.
 
-• Des cases mini jeux : Des cases qui déclenche une mini jeu qui doit être réussi par le joueur pour ne pas retourner en arrière.
+• Des cases mini-jeux : Des cases qui déclenche une mini-jeu qui doit être réussi par le joueur pour ne pas retourner en arrière.
 
-
-• Intelligence artificielle insensée : Cette intelligence artificielle servira avant tout de principal adversaire au joueur. Elle lui posera régulièrement des difficultés par le biais de défis qu’elle imposera au joueur pour progresser et ne manquera pas de faire preuve de sarcasme et d’inventivité pour le surprendre. C’est elle qui sera l’esprit du jeu, si ce n’est le jeu lui-même. C’est elle qui se maîtrise le tout ;
+• Intelligence artificielle insensée : Cette intelligence artificielle servira avant tout de principal adversaire au joueur. Elle lui posera régulièrement des difficultés par le biais de défis qu’elle imposera au joueur pour progresser et ne manquera pas de faire preuve de sarcasme et d’inventivité pour le surprendre. C’est elle qui sera l’esprit du jeu, si ce n’est le jeu lui-même. C’est elle qui se maîtrise le tout. Bien entendu, c'est un programme avec des interactions programmées à l'avance par les développeurs mais pour l'immersion du joueur elle est décrite comme une IA toute puissante.
 
 **Fonctionnalités techniques :**
 
-• Système de sauvegarde automatique : Le jeu bénéficiera d’un système de sauvegarde automatique.;
+• Système de sauvegarde: Le jeu bénéficiera d’un système de sauvegarde le joueur pouvant nommer ses sauvegarde pour les retrouver plus facilement.
 
-• Musique, effets sonores et ambiance : Le jeu utilisera différant effet sonore et des musiques afin de plonger à fond dans le jeu. ;
-
+• Musique, effets sonores et ambiance : Le jeu utilisera différant effet sonore et des musiques afin de de créer une immersion plus importante.
 
 
 **Mini-jeux :**
 
 • Le concours de phrases à l’envers : Le joueur se voit donner un phrase et doit la retaper à l’envers dans un temps limité.
 
-• La danse des doigts invisibles : Une combinaison de touche apparait à l’écran pendant un bref moment et le joueur doit le reproduire sans la voir.
+• La danse des doigts invisibles : Une combinaison de touche apparait à l’écran et le joueur doit le reproduire.
 
 • Le jeu des énigmes illogiques : Le joueur reçoit une énigme loufoque et doit y répondre, il n’y a pas de réponse correcte c’est l’IA qui choisit de manière aléatoire.
 
-• Le concours de dessin de l’impossible : Le joueur doit dessiner quelque chose dans une temps limité et en évitant les obstacles visuels. Tant que le joueur évite les obstacles la mini jeu est réussi.
-
-• La case "musique des fous" : Le joueur écoute un son étrange et doit inventer un titre artistique pour ce « chef d’œuvre ». L’IA décide ensuite de manière aléatoire si c	’est assez loufoque.
+• La case "musique des fous" : Le joueur écoute un son étrange et doit inventer un titre artistique pour ce « chef d’œuvre ». L’IA décide ensuite de manière aléatoire si la réponse est assez loufoque.
 
 ### VII. Contraintes
 
@@ -89,7 +85,8 @@ Le client et le prestataire se mettent d’accord sur un budget de 7000€. Il y
 
 ### IX. Organisation
 
-Les développeurs du projet, qui sont pour rappel des étudiants à l’EPHEC en technologies de l’informatique, s’engagent à organiser au minimum une réunion de minimum deux heures par jours, que ce soit en face-à-face ou en visioconférence. Un échange est prévu avec le client à la fin de chaque phase du développement pour réorienté le projet si besoins. Les Phases se déroule comme ceci : 
+Le premier retour vers le client aura lieu lors de la présentation du MVP (produit minimum viable) puis selon les avis émit par le client la suite du développement adressera les modifications nécessaires. Les retours suivant auront lieu lors des tests et puis la validation.
+
 * Semaine 1 : Cahier des charges.
 * Semaine 2 : Diagramme de classe ULM
 * Semaine 3 : Minimal viable product
@@ -100,9 +97,13 @@ Les développeurs du projet, qui sont pour rappel des étudiants à l’EPHEC en
 
 ### X. Minimal Viable Product
 
-Le MVP le joueur sera placé sur une carte généré aléatoirement avec un nombre de case aléatoire. Il pourra lancé un dé et cela le fera avancer, il pourra alors tomber sur une des 3 types de cases :
+Le MVP le joueur sera placé au sur une case verte au début d'une carte généré aléatoirement avec un nombre de case défini dans le code. La carte aura le format d'une grille et les cases ne pourront pas se coller si elles ne se suivent pas dans l'ordre du chemin emprunté par le joueur. Par exemple la case 9 pourra toucher les cases 8 10 mais pas les autres cases du plateau.
+
+Le joueur pourra lancé un dé et cela le fera avancer, il pourra alors tomber sur une des 4 types de cases :
+
 * Neutre : Il ne se passe rien.
-* Mini Jeu : Un mini jeu sera lancé et le joueur devra la réussir pour ne pas retourner en arrière.
-* Changement: Le plateau change de forme
+* Mini-Jeu : Un mini-jeu sera lancé et le joueur devra la réussir pour ne pas retourner en arrière, ce mini-jeu apparaitra dans le terminal.
+* Changement: Le plateau change de forme mais le joueur reste sur la case, si il était sur la 10 case, il y sera aussi après le modification du plateau.
+* La case de fin: Une case rouge, que le joueur ne pourra pas dépasser. 
 
 La victoire sera gérer quand le jouer tombe sur la case arrivé.
