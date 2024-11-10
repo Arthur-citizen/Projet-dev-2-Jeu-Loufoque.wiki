@@ -103,6 +103,7 @@ Le joueur pourra lancé un dé et cela le fera avancer, il pourra alors tomber s
 
 * Neutre : Il ne se passe rien.
 * Mini-Jeu : Un mini-jeu sera lancé et le joueur devra la réussir pour ne pas retourner en arrière, ce mini-jeu apparaitra dans le terminal.
+* Défi : Le joueur peut, de manière aléatoire, se voir donner un défi farfelu à réaliser.
 * Changement: Le plateau change de forme mais le joueur reste sur la case, si il était sur la 10 case, il y sera aussi après le modification du plateau.
 * La case de fin: Une case rouge, que le joueur ne pourra pas dépasser. 
 
