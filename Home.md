@@ -8,7 +8,7 @@ Professeur Farfelu est un scientifique passionné par la conception de jeux de p
 
 Le projet sera un jeu de plateau (généré de façon aléatoire) développé sur ordinateur qui se distinguera par le fait de posséder des règles dénuées de sens, qui sont modifiées en permanence non seulement par la façon dont le joueur joue mais aussi comment le jeu avance. Ce dernier présentera également des obstacles surprenant ayant pour principal objectif de déstabiliser le joueur.
 
-Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle (dans le lors) dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
+Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle (dans le lore/univers du jeu) dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
 
 Le rendu final du jeu sera fait par le biais d’une interface graphique relativement simpliste, aussi bien pour minimiser l’usage de ressources mais aussi pour une question d’ergonomie et de facilité de prise en main. Il est cependant explicitement demandé que la disposition de certains éléments de cette interface puissent changer de place lors d’une partie, ce afin de dérouter le joueur.
 
@@ -40,9 +40,9 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 • Un menu : Le menu permet au joueur de démarrer une nouvelle partie où de continuer celle précédemment commencer (si elle existe).
 
-• Un plateau aléatoire : Chaque partie génèrera un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de case, ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement. La case de départ est verte et celle de fin est rouge. 
+• Un plateau aléatoire : Chaque partie génèrera un nouveau plateau de jeu sur lequel le joueur évoluera, le plateau sera une suite de case suivant le principe d'un 'jeu de loi', ce afin de garantir que le joueur évolue constamment dans un environnement non familier afin de le surprendre plus efficacement. La case de départ est verte et celle de fin est rouge. 
 
-• Des cases évènement : Des cases qui modifieront le plateau en changeant la forme de celui-ci. Ces cases sont bleu pour les défis insensés, orange pour les mini-jeux, mauve pour la modification du plateau de jeu et grise pour les cases neutres.
+• Des cases évènement : Des cases qui modifieront le plateau en changeant la forme de celui-ci. Ces cases sont bleu pour les défis insensés donné de manière aléatoire, orange pour les mini-jeux, mauve pour la modification du plateau de jeu et grise pour les cases neutres.
 
 • Défis absurdes : Le joueur devra, pour progresser, répondre à des défis absurdes, allant de questions absurdes à des actions insensées. Les défis seront donnée par l'adversaire (le programme), lorsque le joueur atterrit sur des cases précises.
 
