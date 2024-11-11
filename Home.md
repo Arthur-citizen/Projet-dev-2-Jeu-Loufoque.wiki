@@ -8,7 +8,7 @@ Professeur Farfelu est un scientifique passionné par la conception de jeux de p
 
 Le projet sera un jeu de plateau (généré de façon aléatoire) développé sur ordinateur qui se distinguera par le fait de posséder des règles dénuées de sens, qui sont modifiées en permanence non seulement par la façon dont le joueur joue mais aussi comment le jeu avance. Ce dernier présentera également des obstacles surprenant ayant pour principal objectif de déstabiliser le joueur.
 
-Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle (dans le lore/univers du jeu) dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
+Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle (dans l'univers du jeu) dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
 
 Le rendu final du jeu sera fait par le biais d’une interface graphique relativement simpliste, aussi bien pour minimiser l’usage de ressources mais aussi pour une question d’ergonomie et de facilité de prise en main. Il est cependant explicitement demandé que la disposition de certains éléments de cette interface puissent changer de place lors d’une partie, ce afin de dérouter le joueur.
 
@@ -107,4 +107,4 @@ Le joueur pourra lancé un dé et cela le fera avancer, il pourra alors tomber s
 * Changement: Le plateau change de forme mais le joueur reste sur la case, si il était sur la 10 case, il y sera aussi après le modification du plateau.
 * La case de fin: Une case rouge, que le joueur ne pourra pas dépasser. 
 
-La victoire sera gérer quand le jouer tombe sur la case arrivé.
+La victoire sera gérée quand le joueur tombe sur la case d'arrivée.
