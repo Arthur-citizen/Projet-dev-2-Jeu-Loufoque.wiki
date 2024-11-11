@@ -10,7 +10,7 @@ Le projet sera un jeu de plateau (généré de façon aléatoire) développé su
 
 Le jeu se jouant en mode solo, le principal adversaire du joueur serait donc une entité dotée d’une intelligence artificielle (dans l'univers du jeu) dont le rôle sera d’opposer le joueur à divers challenges, difficultés, etc. Le but ultime du jeu étant la victoire, celle-ci ne s’obtiendra pas simplement en atteignant une case finale. L’entité pourrait par exemple estimer qu’une victoire s’octroie au joueur s’il est en mesure de perdre 5 fois d’affilée.
 
-Le rendu final du jeu sera fait par le biais d’une interface graphique relativement simpliste, aussi bien pour minimiser l’usage de ressources mais aussi pour une question d’ergonomie et de facilité de prise en main. Il est cependant explicitement demandé que la disposition de certains éléments de cette interface puissent changer de place lors d’une partie, ce afin de dérouter le joueur.
+Le rendu final du jeu sera fait par le biais d’une interface graphique relativement simple, aussi bien pour minimiser l’usage de ressources mais aussi pour une question d’ergonomie et de facilité de prise en main. Il est cependant explicitement demandé que la disposition de certains éléments de cette interface puissent changer de place lors d’une partie, ce notamment afin de dérouter le joueur.
 
 ### III. Objectif du client
 
@@ -48,24 +48,26 @@ Le jeu sera doté de certaines fonctionnalités, certaines servant avant tout à
 
 • Des cases mini-jeux : Des cases qui déclenche une mini-jeu qui doit être réussi par le joueur pour ne pas retourner en arrière.
 
-• Intelligence artificielle insensée : Cette intelligence artificielle servira avant tout de principal adversaire au joueur. Elle lui posera régulièrement des difficultés par le biais de défis qu’elle imposera au joueur pour progresser et ne manquera pas de faire preuve de sarcasme et d’inventivité pour le surprendre. C’est elle qui sera l’esprit du jeu, si ce n’est le jeu lui-même. C’est elle qui se maîtrise le tout. Bien entendu, c'est un programme avec des interactions programmées à l'avance par les développeurs mais pour l'immersion du joueur elle est décrite comme une IA toute puissante.
+• Intelligence artificielle insensée : Cette intelligence artificielle* servira avant tout de principal adversaire au joueur. Elle lui posera régulièrement des difficultés par le biais de défis qu’elle imposera au joueur pour progresser et ne manquera pas de faire preuve de sarcasme et d’inventivité pour le surprendre. C’est elle qui sera l’esprit du jeu, si ce n’est le jeu lui-même. C’est elle qui se maîtrise le tout. Bien entendu, c'est un programme avec des interactions programmées à l'avance par les développeurs mais pour l'immersion du joueur elle est décrite comme une IA toute puissante.
+
+*Note concernant l'intelligence artificielle : Il ne s'agit pas d'une IA à proprement parler, soit celle-ci n'est pas pourvue d'une quelconque forme d'intelligence et n'est donc pas en mesure d'apprendre. Il s'agit principalement d'un algorithme au comportement pré-défini.
 
 **Fonctionnalités techniques :**
 
-• Système de sauvegarde: Le jeu bénéficiera d’un système de sauvegarde le joueur pouvant nommer ses sauvegarde pour les retrouver plus facilement.
+• Système de sauvegarde: Le jeu bénéficiera d’un système de sauvegarde offrant au joueur la possibilité de nommer ses sauvegardes afin de faciliter la gestion de ces dernières.
 
-• Musique, effets sonores et ambiance : Le jeu utilisera différant effet sonore et des musiques afin de de créer une immersion plus importante.
+• Musique, effets sonores et ambiance : Le jeu utilisera différents effets sonores et musiques afin de favoriser l'immersion.
 
 
 **Mini-jeux :**
 
-• Le concours de phrases à l’envers : Le joueur se voit donner un phrase et doit la retaper à l’envers dans un temps limité.
+• Le concours de phrases à l’envers : Le joueur se voit donner un phrase et doit la réécrire à l’envers dans un temps imparti.
 
-• La danse des doigts invisibles : Une combinaison de touche apparait à l’écran et le joueur doit le reproduire.
+• La danse des doigts invisibles : Une combinaison de touche apparait à l’écran et le joueur doit la reproduire.
 
 • Le jeu des énigmes illogiques : Le joueur reçoit une énigme loufoque et doit y répondre, il n’y a pas de réponse correcte c’est l’IA qui choisit de manière aléatoire.
 
-• La case "musique des fous" : Le joueur écoute un son étrange et doit inventer un titre artistique pour ce « chef d’œuvre ». L’IA décide ensuite de manière aléatoire si la réponse est assez loufoque.
+• La case "musique des fous" : Le joueur écoute un son étrange et doit inventer un titre artistique pour ce « chef d’œuvre ». L’IA décide ensuite de manière aléatoire si la réponse est valide.
 
 ### VII. Contraintes
 
@@ -85,7 +87,7 @@ Le client et le prestataire se mettent d’accord sur un budget de 7000€. Il y
 
 ### IX. Organisation
 
-Le premier retour vers le client aura lieu lors de la présentation du MVP (produit minimum viable) puis selon les avis émit par le client la suite du développement adressera les modifications nécessaires. Les retours suivant auront lieu lors des tests et puis la validation.
+Le premier retour vers le client aura lieu lors de la présentation du MVP (produit minimum viable) puis selon les avis émis par le client. La suite du développement adressera les modifications nécessaires. Les retours suivants auront lieu lors des tests et enfin la validation.
 
 * Semaine 1 : Cahier des charges.
 * Semaine 2 : Diagramme de classe ULM
@@ -97,14 +99,14 @@ Le premier retour vers le client aura lieu lors de la présentation du MVP (prod
 
 ### X. Minimal Viable Product
 
-Le MVP le joueur sera placé au sur une case verte au début d'une carte généré aléatoirement avec un nombre de case défini dans le code. La carte aura le format d'une grille et les cases ne pourront pas se coller si elles ne se suivent pas dans l'ordre du chemin emprunté par le joueur. Par exemple la case 9 pourra toucher les cases 8 10 mais pas les autres cases du plateau.
+Comme MVP, le joueur sera initialement placé sur une case verte au début d'une carte générée aléatoirement avec un nombre de case défini dans le code. La carte aura le format d'une matrice et les cases ne pourront pas se coller si elles ne se suivent pas dans l'ordre du chemin emprunté par le joueur. Par exemple la case 9 pourra toucher les cases 8 et 10 mais pas les autres cases du plateau.
 
-Le joueur pourra lancé un dé et cela le fera avancer, il pourra alors tomber sur une des 4 types de cases :
+Le joueur pourra lancer un dé et cela le fera avancer, il pourra alors tomber sur une des 4 types de cases :
 
 * Neutre : Il ne se passe rien.
-* Mini-Jeu : Un mini-jeu sera lancé et le joueur devra la réussir pour ne pas retourner en arrière, ce mini-jeu apparaitra dans le terminal.
-* Défi : Le joueur peut, de manière aléatoire, se voir donner un défi farfelu à réaliser.
-* Changement: Le plateau change de forme mais le joueur reste sur la case, si il était sur la 10 case, il y sera aussi après le modification du plateau.
+* Mini-Jeu : Un mini-jeu sera lancé et le joueur devra le réussir pour ne pas retourner en arrière. Ce mini-jeu apparaitra dans le terminal.
+* Défi : Le joueur peut, de manière aléatoire, recevoir un défi farfelu à réaliser.
+* Changement: Le plateau change de forme mais le joueur reste sur la case. S'il était sur la 10 case, il y restera même après modification du plateau.
 * La case de fin: Une case rouge, que le joueur ne pourra pas dépasser. 
 
 La victoire sera gérée quand le joueur tombe sur la case d'arrivée.
