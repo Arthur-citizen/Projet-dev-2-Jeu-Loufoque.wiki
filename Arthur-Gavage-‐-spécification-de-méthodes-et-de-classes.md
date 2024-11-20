@@ -138,7 +138,9 @@
     def animate_gif(self):
         """
         - la fonction utiilise le GIF bg.gif, sépare toutes les images composants le GIF dans une liste
-        - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image 
+        - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image
+        PRE: None
+        POST: None
         """
         try:
             self.current_frame = (self.current_frame + 1) % len(self.gif_frames)
