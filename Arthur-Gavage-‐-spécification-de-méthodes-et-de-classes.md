@@ -45,6 +45,7 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
             playsound(self.chemin_fichier)
         except Exception as e:
             print(f"Erreur lors de la lecture du fichier wav : {e}")
+            print("Est-ce que la librairie playsound 1.2.2 est bine installé")
         try:
             self.fenetre_wav = tk.Tk()
             self.fenetre_wav.title("Mini-jeu de musique")
