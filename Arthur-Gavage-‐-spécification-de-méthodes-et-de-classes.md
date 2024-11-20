@@ -1,3 +1,6 @@
+https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
+
+109-124
 ```python
     def reponse_random(self):
         '''
@@ -16,6 +19,7 @@
         self.bouton_wav.config(state=tk.DISABLED) #désactive le bouton après validation
         self.fenetre_wav.after(2000, self.fenetre_wav.destroy) #ferme la fenêtre après 2 sec
 ```
+126-175
 ```python
     def lancer(self):
         """
@@ -68,7 +72,23 @@
         except:
             print("Erreur pour la création de la fenêtre de réponse")
 ```
-
+234-243
+```python
+    def animate_gif(self):
+        """
+        - la fonction utiilise le GIF bg.gif, sépare toutes les images composants le GIF dans une liste
+        - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image
+        PRE: None
+        POST: None
+        """
+        try:
+            self.current_frame = (self.current_frame + 1) % len(self.gif_frames)
+            self.background_label.configure(image=self.gif_frames[self.current_frame])
+            self.fenetre.after(25, self.animate_gif)
+        except:
+            print("erreur fonction anime_gif")
+```
+393-428
 ```python
     def lancerDe(self):
         """
@@ -107,6 +127,7 @@
         except:
             print("Erreur fonction lancerDe")
 ```
+448-472
 ```python
     def afficher(self):
         """
@@ -133,19 +154,4 @@
         self.afficherPlateau()
 
         self.root.mainloop()
-```
-```python
-    def animate_gif(self):
-        """
-        - la fonction utiilise le GIF bg.gif, sépare toutes les images composants le GIF dans une liste
-        - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image
-        PRE: None
-        POST: None
-        """
-        try:
-            self.current_frame = (self.current_frame + 1) % len(self.gif_frames)
-            self.background_label.configure(image=self.gif_frames[self.current_frame])
-            self.fenetre.after(25, self.animate_gif)
-        except:
-            print("erreur fonction anime_gif")
 ```
