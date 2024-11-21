@@ -1,3 +1,5 @@
+https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
+
 ```python     
    def putPosInCase(self):
         """
@@ -78,7 +80,8 @@
             if all(cell.type == "VIDE" for cell in temp):
                 for j in plat:
                     j.pop(i)
-        return plat```
+        return plat
+```
 
 
 
@@ -132,7 +135,8 @@
                 except:
                     tentative += 1
             temp +=1
-            self.size +=5```
+            self.size +=5
+```
 
 
 
