@@ -1,11 +1,12 @@
 # Analyse réflexive
 ## Forces et Faiblesses
 
-* Une difficulté à s'organiser: nous n'avons pas établit une to-do liste pour s'organiser.
+* Une difficulté à s'organiser: Une checklist n'a pas été dressée pour clarifier ce qui est à faire.
+* Le cahier des charges n'
 * Nous avons rapidement choisi le framework d'interface graphique (tKinter).
 * Nous n'avons pas vraiment fais une mise au point avant celle-ci. 
 
 ## Améliorations 
 
-* Nous allons améliorer notre organisation en utilisant une to-do liste.
-* Nous allons en faire plus souvent pour être sûr que tout le monde soit au fait de ce qu'il faut faire.
+* Une checklist devra être dressée dès le départ afin de répartir plus équitablement les tâches à réaliser entre les différents intervenants dans le projet ;
+* Des réunions régulières seront organisées afin d'améliorer la communication entre les membres de l'équipe
