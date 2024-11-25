@@ -1,12 +1,14 @@
 # Analyse réflexive
 ## Forces et Faiblesses
 
-* Une difficulté à s'organiser: Une checklist n'a pas été dressée pour clarifier ce qui est à faire.
-* Le cahier des charges n'
+### Forces
+* Le cahier des charges manque de clarté sur certaines clauses ;
+* La gestion de projet est déficiente : Elle n'a pas été organisée et discutée au préalable, résultant donc en le manque de certaines ressources et repères, comme une checklist par exemple ;
+
+### Faiblesses
 * Nous avons rapidement choisi le framework d'interface graphique (tKinter).
-* Nous n'avons pas vraiment fais une mise au point avant celle-ci. 
 
 ## Améliorations 
 
-* Une checklist devra être dressée dès le départ afin de répartir plus équitablement les tâches à réaliser entre les différents intervenants dans le projet ;
+* Une checklist devra être dressée au préalable afin de répartir plus équitablement les tâches à réaliser entre les différents intervenants dans le développement du projet ;
 * Des réunions régulières seront organisées afin d'améliorer la communication entre les membres de l'équipe
