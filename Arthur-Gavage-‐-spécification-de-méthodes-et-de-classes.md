@@ -1,14 +1,18 @@
 https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
 
-109-124
+ligne 102
 ```python
     def reponse_random(self):
         '''
         - écrit si la réponse est bonne ou pas dans la fenêtre tkinker
         - rend le boutton innacessible après l'avoir pressé
         - ferme la fenêtre après 2 sec suivant la pression du boutton
-        PRE: None
-        POST: None
+        PRE: 
+            - La méthode est appelée dans un contexte où `self.reponse_correcte` est défini comme un booléen.
+        POST: 
+            - Le texte affiché dans `self.result_wav` reflète l'état de `self.reponse_correcte`.
+            - Le bouton est désactivé.
+            - La fenêtre est détruite après 2 secondes.
         '''
         if self.reponse_correcte:
             self.result_wav.set("Réponse correcte!")
@@ -19,7 +23,7 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
         self.bouton_wav.config(state=tk.DISABLED) #désactive le bouton après validation
         self.fenetre_wav.after(2000, self.fenetre_wav.destroy) #ferme la fenêtre après 2 sec
 ```
-126-175
+ligne 123
 ```python
     def lancer(self):
         """
@@ -27,8 +31,12 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
         - vérifie si les fichiers .wav existes
         - joue un fichier .wav choisi au hasard dans la liste wav
         - crée une fenêtre pour donner la réponse la réussite de ce mini-jeu est défini par une fonction random
-        PRE: None
-        POST: None
+        PRE:  
+            - la bibliothèque playsound est installée
+        POST:
+            - raise : FileNotFoundError: pas trouvé les fichier .wav
+            - Exception : erreur de lecture de fichier .wav
+            - except : erreur lors de la création de la fenêtre de réponse
         """
 
         self.chemin_fichier = random.choice(self.chemin_fichier_wav) #un fichier aléatoire
@@ -47,7 +55,7 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
             print(f"Erreur lors de la lecture du fichier wav : {e}")
             print("Est-ce que la librairie playsound 1.2.2 est bine installé")
         try:
-            self.fenetre_wav = tk.Tk()
+            self.fenetre_wav = tk.Tk()            
             self.fenetre_wav.title("Mini-jeu de musique")
 
             #explication
@@ -73,14 +81,17 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
         except:
             print("Erreur pour la création de la fenêtre de réponse")
 ```
-234-243
+ligne 235
 ```python
     def animate_gif(self):
         """
         - la fonction utiilise le GIF bg.gif, sépare toutes les images composants le GIF dans une liste
-        - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image
-        PRE: None
-        POST: None
+        - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image 
+        PRE: 
+            - l'initialisation de la liste self.gif_frames c'est passé correctement
+            - self.current_frame à bien été initialisé dans le init
+        POST: 
+            - except: erreur dans l'éxécution de la fonction animate_gif
         """
         try:
             self.current_frame = (self.current_frame + 1) % len(self.gif_frames)
@@ -89,56 +100,60 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
         except:
             print("erreur fonction anime_gif")
 ```
-393-428
+ligne 423
 ```python
     def lancerDe(self):
         """
         Cette fonction simule un lancé de dé à 6 côté, ensuite elle met le plateau de jeu à jour en fontion de la case sur où atterit le joueur. 
         Elle renvoie le résultat du lancé de dé dans  le variable 'num'.
-        :return: 
-        - num : int : entre 1 et 6
+        PRE:
+            - joueur.pos doit être un int
+        POST:
+            - le joueur avance de 1 à 6 cases
+            - en fonction du type de case sur où le joueur fini un jeu, mini-jeu, rien ou la fin du jeu
+            - 60% de chance d'avoir un défi si le joueur tombe sur une case défi
+            
+            
         """
-        try:
-            num= random.randint(1,6)
-            self.joueur.pos += (num if (self.joueur.pos + num) < len(self.cases) else len(self.cases)-1-self.joueur.pos)
+        num = random.randint(1,6)
+        self.joueur.pos += (num if (self.joueur.pos + num) < len(self.cases) else len(self.cases)-1-self.joueur.pos)
+        self.afficherPlateau()
+
+        if self.cases[self.joueur.pos].type == "JEU" :
+            self.root.update_idletasks()
+
+            random.choice(self.jeu).lancer()
+
+        elif self.cases[self.joueur.pos].type == "EVENT":
+            self.fairePlateau()
+            self.clear_matrice()
+            self.update_pos_in_case()
+            self.tailleCase=self.calculateCaseSize()
             self.afficherPlateau()
+        elif self.cases[self.joueur.pos].type == "ARRIVE":
+            print("win gg")
+            self.root.quit()
 
-            if self.cases[self.joueur.pos].type == "JEU" :
-                self.root.update_idletasks()
-
-                random.choice(self.jeu).lancer()
-
-            elif self.cases[self.joueur.pos].type == "EVENT":
-                self.plat = self.fairePlateau()
-                self.plat = self.clearMat(self.plat)
-                self.putPosInCase()
-                self.tailleCase=self.calculateCaseSize()
-                self.afficherPlateau()
-            elif self.cases[self.joueur.pos].type == "ARRIVE":
-                print("win gg")
-                self.root.quit()
-
-            else:
-                if random.randint(1,10) >4:
-                    t=(random.choice(self.defi))
-                    if type(t)== list:
-                        t=random.choice(t)
-                    print(t)
-            return num
-        except:
-            print("Erreur fonction lancerDe")
+        else:
+            if random.randint(1,10) > 4:
+                t=(random.choice(self.defi))
+                if type(t)== list:
+                    t=random.choice(t)
+                print(t)
 ```
-448-472
+ligne 491
 ```python
     def afficher(self):
         """
         Cette fonction initialise l'affichage du plateau de jeu
-        - crée un canvas pour le plateau de jeu
-        - ajoute le bouton de lancé de dé
-        - affiche le tableau initial
-        - démarre la boucle principal avec mainloop()
 
-        :return: None
+        PRE:
+            - largeur_Fenetre et hauteur_fenetre doivent être un int  
+        POST:
+            - crée un canvas pour le plateau de jeu
+            - ajoute le bouton de lancé de dé
+            - affiche le tableau initial
+            - démarre la boucle principal avec mainloop()
         """
         self.root = tk.Tk()
         self.root.title("Plateau Interface")
@@ -147,12 +162,11 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
         self.tailleCase = self.calculateCaseSize()
 
 
-        self.canvas = tk.Canvas(self.root, width=self.largeurFenetre, height=self.hauteurFenetre)
+        self.canvas = tk.Canvas(self.root, width=self.largeur_Fenetre, height=self.hauteur_Fenetre)
         self.canvas.pack()
 
-        boutonDe = tk.Button(self.root, text="Lancer le dé", command=self.lancerDe)
-        boutonDe.pack()
+        bouton_De = tk.Button(self.root, text="Lancer le dé", command=self.lancerDe)
+        bouton_De.pack()
         self.afficherPlateau()
 
         self.root.mainloop()
-```
