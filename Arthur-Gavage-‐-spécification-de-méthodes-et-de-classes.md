@@ -1,6 +1,6 @@
-https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/main.py
+https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py
 
-ligne 102
+https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L307
 ```python
     def reponse_random(self):
         '''
@@ -23,7 +23,8 @@ ligne 102
         self.bouton_wav.config(state=tk.DISABLED) #désactive le bouton après validation
         self.fenetre_wav.after(2000, self.fenetre_wav.destroy) #ferme la fenêtre après 2 sec
 ```
-ligne 123
+
+[ligne 123](https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L328)
 ```python
     def lancer(self):
         """
@@ -81,7 +82,7 @@ ligne 123
         except:
             print("Erreur pour la création de la fenêtre de réponse")
 ```
-ligne 235
+[ligne 235](https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/gui.py#L65)
 ```python
     def animate_gif(self):
         """
@@ -100,7 +101,7 @@ ligne 235
         except:
             print("erreur fonction anime_gif")
 ```
-ligne 423
+[ligne 423](https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L272)
 ```python
     def lancerDe(self):
         """
@@ -141,7 +142,7 @@ ligne 423
                     t=random.choice(t)
                 print(t)
 ```
-ligne 491
+[ligne 491](https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/gui.py#L167)
 ```python
     def afficher(self):
         """
