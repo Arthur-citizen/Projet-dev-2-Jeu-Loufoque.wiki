@@ -1,5 +1,3 @@
-https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py
-
 https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L307
 ```python
     def reponse_random(self):
