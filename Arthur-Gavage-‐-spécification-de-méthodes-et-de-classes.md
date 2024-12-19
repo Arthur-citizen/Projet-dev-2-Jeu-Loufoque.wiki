@@ -34,8 +34,8 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L
             - la bibliothèque playsound est installée
         POST:
             - raise : FileNotFoundError: pas trouvé les fichier .wav
-            - Exception : erreur de lecture de fichier .wav
-            - except : erreur lors de la création de la fenêtre de réponse
+            - si les fichiers ".wav" ne se joue pas un message est affiché dans la console.
+            - si la fenêtre de réponse ne s'affiche pas un message est affiché dans la console.
         """
 
         self.chemin_fichier = random.choice(self.chemin_fichier_wav) #un fichier aléatoire
@@ -87,10 +87,10 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L
         - la fonction utiilise le GIF bg.gif, sépare toutes les images composants le GIF dans une liste
         - fais défiler la liste d'image avec un intervalle de 25 millisecondes entre chaque image 
         PRE: 
-            - l'initialisation de la liste self.gif_frames c'est passé correctement
-            - self.current_frame à bien été initialisé dans le init
+            - les images du gif présente dans l'ordre dans la liste self.gif_frames.
+            - self.current_frame à bien été initialisé dans le init.
         POST: 
-            - except: erreur dans l'éxécution de la fonction animate_gif
+            - si la la fonction animate_gif rencontre un problème un message est affiché en console.
         """
         try:
             self.current_frame = (self.current_frame + 1) % len(self.gif_frames)
@@ -101,7 +101,7 @@ https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L
 ```
 [ligne 423](https://github.com/Arthur-citizen/Projet-dev-2-Jeu-Loufoque/blob/main/model.py#L272)
 ```python
-    def lancerDe(self):
+    def lancer_de(self):
         """
         Cette fonction simule un lancé de dé à 6 côté, ensuite elle met le plateau de jeu à jour en fontion de la case sur où atterit le joueur. 
         Elle renvoie le résultat du lancé de dé dans  le variable 'num'.
